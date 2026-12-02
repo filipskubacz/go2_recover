@@ -1,0 +1,98 @@
+# =================================
+# Python / General
+# =================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# =================================
+# uv (Virtual Environments & Tools)
+# =================================
+.venv
+.venv/
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+.uv/
+
+# =================================
+# Ruff (Linter & Formatter cache)
+# =================================
+.ruff_cache/
+
+# =================================
+# Pytest / Testing / Coverage
+# =================================
+.pytest_cache/
+.cache/
+.tox/
+.nox/
+hatch_build.json
+htmlcov/
+.coverage
+.coverage.*
+cache/
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+
+# =================================
+# MLflow (Local tracking & artifacts)
+# =================================
+mlruns/
+mlartifacts/
+outputs/
+logs/
+mlruns*.db
+mlflow.db
+*-shm
+*-wal
+**/basic_auth.db
+
+# =================================
+# Generated USD Recordings
+# =================================
+recordings/
+
+# =================================
+# IDEs and Editors
+# =================================
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+.settings/
+
+# =================================
+# Environment Variables & OS Files
+# =================================
+.env
+.env.local
+.DS_Store
+Thumbs.db

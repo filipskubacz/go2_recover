@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "go2-recover"
+version = "0.1.0"
+description = "Unitree Go2 physically plausible fall recovery and self-righting with pure RL (PPO) for IsaacLab v3.1+"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.entry-points."isaaclab.tasks"]
+go2_recover = "go2_recover.tasks"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["go2_recover*"]
+
+[tool.basedpyright]
+venvPath = "/home/filip/IsaacLab"
+venv = ".venv"
+extraPaths = ["/home/filip/IsaacLab/source/*"]
+pythonVersion = "3.12"
+pythonPlatform = "Linux"
+typeCheckingMode = "basic"
+reportGeneralTypeIssues = "none"   # avoids errors on @configclass MISSING defaults
+reportOptionalMemberAccess = "none"
+reportUnknownMemberType = "none"
+reportUnknownVariableType = "none"
+reportUnknownArgumentType = "none"
+reportMissingTypeStubs = "none"
+reportAssignmentType = "none"
+reportAttributeAccessIssue = "none"
+reportArgumentType = "none"
+reportOptionalSubscript = "none"
